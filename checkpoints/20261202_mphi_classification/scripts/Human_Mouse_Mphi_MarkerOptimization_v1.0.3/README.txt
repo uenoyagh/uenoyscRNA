@@ -1,0 +1,12 @@
+Human_Mouse_Mphi_MarkerOptimization v1.0.3 | candidate sensitivity audit
+Run: python3 analysis.py PATH_TO_v1.0.1_results.zip PATH_TO_v1.0.2_results.zip results
+Dependencies: numpy pandas scipy. Input SHA256 recorded. No source RDS access/write, no final reclassification.
+All 7 candidate-model scores and projected labels reproduced against v1.0.2. Mouse A remains frozen legacy 4-class, not a score-refit. Human A_recomputed reproduces A_frozen.
+01-02: 5 x 5 independent activity thresholds x 3 dominance margins; positive dominance margin prevents overlapping dominant labels. Agreement uses eligible non-LAM units, cell-count weighted; donor compositions use all cells as denominator. LAM override preserved. Unclassified retained.
+03: donor-specific agreement against all-unit anchors, donor-equal and separate mouse cohort anchors, within-donor Spearman correlations with log median UMI. These are descriptive unit-level summaries, not batch correction.
+04: unit-weighted within-donor centering and OLS of Resolution z on Resident z and log1p(median UMI). R2 is fraction of within-donor variation explained jointly by both predictors, not causal or a corrected score; no labels changed. No p-values, nested units are not independent biological replicates.
+05: human GAS6 removal with gene and program anchors refit, same eligible non-LAM units, retained and newly assigned Resolution cells. Not external validation.
+06-07: all mouse eligible non-LAM donor-cluster units with C/D comparison; changed unit marker profiles.
+08/11/12: markers disjoint from the union of candidate I/R score panels in each species, compare within donor requiring >=20 cells per class; 12 compares only donors with both A and candidate contrasts. Legacy mouse A annotation marker provenance not fully excluded; not independent validation. Marker discovery and validation in same data set; no performance claims.
+09-10: SPP1 only measured among seven HSC ligand candidates in v1.0.1. Source share defined as cell-count times mean log1p(CP10k), NOT raw transcript share or secretion. All cells including unclassified are in denominator; compare by donor, not across non-equivalent state names. Other six genes require additional source tables or RDS. No inference of HSC activation from RNA alone.
+No selection of model based on NAS or treatment effects. No final model selection. Recommended: retain frozen A; investigate additional independent validation before replacement.
