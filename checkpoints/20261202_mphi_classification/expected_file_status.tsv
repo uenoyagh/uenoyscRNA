@@ -1,0 +1,22 @@
+name	role	status
+Human_MASH_Axis1_Function4States_with_without_LAM_v1.0.61_bundle.zip	Human 4 functional states plus LAM	MISSING
+Human_MASH_Axis1_Function4States_with_without_LAM_v1.0.61_Editable.xlsx	Human composition workbook	FOUND
+Human_MASH_Axis1_FourFunctionalStates_without_LAM_v1.0.61.png	Human figure	FOUND
+Human_MASH_Axis1_FourFunctionalStates_with_LAM_v1.0.61.png	Human figure	FOUND
+Human_MASH_Axis1_SixState_UnclassifiedAudit_v1.0.62_Editable.xlsx	Frozen crosswalk input	FOUND
+Human_MASH_Axis1_AntiInflammatory_Threshold_ResolutionSensitivity_v1.0.66_Editable.xlsx	Sensitivity	FOUND
+Human_MASH_Axis1_AllFractions_Reclassified_025_050_075_v1.0.67_Editable.xlsx	Sensitivity	FOUND
+Human_MASH_Axis1_AntiCD163_v1.0.68_RunPackage.zip	Marker audit	FOUND
+Human_MASH_Axis1_AntiCD163_v1.0.68_EditableFigures.xlsx	Marker audit	FOUND
+Human_MASH_Axis1_AntiStress_v1.0.69_RunPackage.zip	Stress audit	FOUND
+Human_MASH_v1.0.70_DotPlot_HSC_Ligands_RWB75_NAS0246.pdf	HSC ligand figure	FOUND
+Human_MASH_v1.0.71_StressDotPlot_3Markers_NAS0246.pdf	Stress figure	MISSING
+Human_MASH_v1.0.71_StressDotPlot_3Markers_NAS046.pdf	Stress figure	FOUND
+Human_MASH_v1.0.71_StressDotPlot_StressLipid6Markers_NAS0246.pdf	Stress figure	MISSING
+Human_MASH_v1.0.71_StressDotPlot_StressLipid6Markers_NAS046.pdf	Stress figure	MISSING
+Mouse_MASH_v1.0.64_Optimal5Class_AllMphi_Editable.xlsx	Canonical mouse five-group source	FOUND
+Mouse_MASH_v1.0.64p1_FiveGroup_HumanStyle_Line_Editable.xlsx	Canonical mouse main figure workbook	FOUND
+Mouse_MASH_v1.0.65_ComponentLineCharts_Editable.xlsx	Canonical component charts	FOUND
+Mouse_MASH_v1.0.65_ComponentLineCharts_Disease.png	Component chart	FOUND
+Mouse_MASH_v1.0.65_ComponentLineCharts_Treatment.png	Component chart	FOUND
+Mouse_MASH_v1.0.65_ComponentLineCharts.pdf	Component charts	FOUND
